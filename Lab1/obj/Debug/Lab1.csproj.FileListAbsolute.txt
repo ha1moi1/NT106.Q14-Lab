@@ -1,0 +1,17 @@
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.csproj.AssemblyReference.cache
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Dashboard.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Properties.Resources.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.csproj.GenerateResource.cache
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.csproj.CoreCompileInputs.cache
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\bin\Debug\Lab1.exe.config
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\bin\Debug\Lab1.exe
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\bin\Debug\Lab1.pdb
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.exe
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.pdb
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.exe.config
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.SumTwoNumber.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.FindMaxAndMin.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.ReadNum.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._3._1_ReadNum_version_Pro.ReadNumPro.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._6._CalculationOnDemand.CalculationOnDemand.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.TicketManagement.resources
