@@ -29,12 +29,16 @@
         private void InitializeComponent()
         {
             this.title = new System.Windows.Forms.Label();
-            this.tbFirstNumInput = new System.Windows.Forms.TextBox();
-            this.tbSecondNumInput = new System.Windows.Forms.TextBox();
+            this.tb_First_Number = new System.Windows.Forms.TextBox();
+            this.tb_Second_Number = new System.Windows.Forms.TextBox();
             this.lbFirstNum = new System.Windows.Forms.Label();
             this.lbSecondNum = new System.Windows.Forms.Label();
-            this.cbOption = new System.Windows.Forms.ComboBox();
+            this.cb_Option = new System.Windows.Forms.ComboBox();
             this.lbOption = new System.Windows.Forms.Label();
+            this.btn_Clear = new System.Windows.Forms.Button();
+            this.btn_Escape = new System.Windows.Forms.Button();
+            this.btn_Calculation = new System.Windows.Forms.Button();
+            this.tb_Result = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
             // title
@@ -47,21 +51,21 @@
             this.title.TabIndex = 0;
             this.title.Text = "Tính toán theo yêu cầu";
             // 
-            // tbFirstNumInput
+            // tb_First_Number
             // 
-            this.tbFirstNumInput.Font = new System.Drawing.Font("Calibri", 13.74545F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbFirstNumInput.Location = new System.Drawing.Point(205, 109);
-            this.tbFirstNumInput.Name = "tbFirstNumInput";
-            this.tbFirstNumInput.Size = new System.Drawing.Size(150, 33);
-            this.tbFirstNumInput.TabIndex = 1;
+            this.tb_First_Number.Font = new System.Drawing.Font("Calibri", 13.74545F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_First_Number.Location = new System.Drawing.Point(205, 109);
+            this.tb_First_Number.Name = "tb_First_Number";
+            this.tb_First_Number.Size = new System.Drawing.Size(150, 33);
+            this.tb_First_Number.TabIndex = 1;
             // 
-            // tbSecondNumInput
+            // tb_Second_Number
             // 
-            this.tbSecondNumInput.Font = new System.Drawing.Font("Calibri", 13.74545F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbSecondNumInput.Location = new System.Drawing.Point(597, 109);
-            this.tbSecondNumInput.Name = "tbSecondNumInput";
-            this.tbSecondNumInput.Size = new System.Drawing.Size(150, 33);
-            this.tbSecondNumInput.TabIndex = 2;
+            this.tb_Second_Number.Font = new System.Drawing.Font("Calibri", 13.74545F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Second_Number.Location = new System.Drawing.Point(597, 109);
+            this.tb_Second_Number.Name = "tb_Second_Number";
+            this.tb_Second_Number.Size = new System.Drawing.Size(150, 33);
+            this.tb_Second_Number.TabIndex = 2;
             // 
             // lbFirstNum
             // 
@@ -83,17 +87,17 @@
             this.lbSecondNum.TabIndex = 4;
             this.lbSecondNum.Text = "Nhập số thứ hai (B):";
             // 
-            // cbOption
+            // cb_Option
             // 
-            this.cbOption.Font = new System.Drawing.Font("Calibri", 13.74545F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cbOption.FormattingEnabled = true;
-            this.cbOption.Items.AddRange(new object[] {
+            this.cb_Option.Font = new System.Drawing.Font("Calibri", 11.78182F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.cb_Option.FormattingEnabled = true;
+            this.cb_Option.Items.AddRange(new object[] {
             "Bảng cửu chương",
             "Tính toán giá trị"});
-            this.cbOption.Location = new System.Drawing.Point(205, 179);
-            this.cbOption.Name = "cbOption";
-            this.cbOption.Size = new System.Drawing.Size(171, 34);
-            this.cbOption.TabIndex = 5;
+            this.cb_Option.Location = new System.Drawing.Point(205, 179);
+            this.cb_Option.Name = "cb_Option";
+            this.cb_Option.Size = new System.Drawing.Size(150, 30);
+            this.cb_Option.TabIndex = 5;
             // 
             // lbOption
             // 
@@ -105,17 +109,67 @@
             this.lbOption.TabIndex = 6;
             this.lbOption.Text = "Lựa chọn:";
             // 
+            // btn_Clear
+            // 
+            this.btn_Clear.Font = new System.Drawing.Font("Calibri", 11.12727F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Clear.Location = new System.Drawing.Point(327, 249);
+            this.btn_Clear.Name = "btn_Clear";
+            this.btn_Clear.Size = new System.Drawing.Size(124, 34);
+            this.btn_Clear.TabIndex = 8;
+            this.btn_Clear.Text = "Xóa";
+            this.btn_Clear.UseVisualStyleBackColor = true;
+            this.btn_Clear.Click += new System.EventHandler(this.btn_Clear_Click);
+            // 
+            // btn_Escape
+            // 
+            this.btn_Escape.Font = new System.Drawing.Font("Calibri", 11.12727F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Escape.Location = new System.Drawing.Point(558, 249);
+            this.btn_Escape.Name = "btn_Escape";
+            this.btn_Escape.Size = new System.Drawing.Size(124, 34);
+            this.btn_Escape.TabIndex = 9;
+            this.btn_Escape.Text = "Thoát";
+            this.btn_Escape.UseVisualStyleBackColor = true;
+            this.btn_Escape.Click += new System.EventHandler(this.btn_Escape_Click);
+            // 
+            // btn_Calculation
+            // 
+            this.btn_Calculation.Font = new System.Drawing.Font("Calibri", 11.12727F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Calculation.Location = new System.Drawing.Point(85, 249);
+            this.btn_Calculation.Name = "btn_Calculation";
+            this.btn_Calculation.Size = new System.Drawing.Size(124, 34);
+            this.btn_Calculation.TabIndex = 10;
+            this.btn_Calculation.Text = "Tính Toán";
+            this.btn_Calculation.UseVisualStyleBackColor = true;
+            this.btn_Calculation.Click += new System.EventHandler(this.btn_Calculation_Click);
+            // 
+            // tb_Result
+            // 
+            this.tb_Result.Font = new System.Drawing.Font("Calibri", 11.12727F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tb_Result.Location = new System.Drawing.Point(12, 307);
+            this.tb_Result.Multiline = true;
+            this.tb_Result.Name = "tb_Result";
+            this.tb_Result.ReadOnly = true;
+            this.tb_Result.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.tb_Result.Size = new System.Drawing.Size(776, 185);
+            this.tb_Result.TabIndex = 11;
+            this.tb_Result.Text = "\r\n";
+            this.tb_Result.TextChanged += new System.EventHandler(this.tb_Result_TextChanged);
+            // 
             // CalculationOnDemand
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.cbOption);
+            this.ClientSize = new System.Drawing.Size(800, 504);
+            this.Controls.Add(this.tb_Result);
+            this.Controls.Add(this.btn_Calculation);
+            this.Controls.Add(this.btn_Escape);
+            this.Controls.Add(this.btn_Clear);
+            this.Controls.Add(this.cb_Option);
             this.Controls.Add(this.lbOption);
             this.Controls.Add(this.lbSecondNum);
             this.Controls.Add(this.lbFirstNum);
-            this.Controls.Add(this.tbSecondNumInput);
-            this.Controls.Add(this.tbFirstNumInput);
+            this.Controls.Add(this.tb_Second_Number);
+            this.Controls.Add(this.tb_First_Number);
             this.Controls.Add(this.title);
             this.Name = "CalculationOnDemand";
             this.Text = "Calculation On Demand";
@@ -127,11 +181,15 @@
         #endregion
 
         private System.Windows.Forms.Label title;
-        private System.Windows.Forms.TextBox tbFirstNumInput;
-        private System.Windows.Forms.TextBox tbSecondNumInput;
+        private System.Windows.Forms.TextBox tb_First_Number;
+        private System.Windows.Forms.TextBox tb_Second_Number;
         private System.Windows.Forms.Label lbFirstNum;
         private System.Windows.Forms.Label lbSecondNum;
-        private System.Windows.Forms.ComboBox cbOption;
+        private System.Windows.Forms.ComboBox cb_Option;
         private System.Windows.Forms.Label lbOption;
+        private System.Windows.Forms.Button btn_Clear;
+        private System.Windows.Forms.Button btn_Escape;
+        private System.Windows.Forms.Button btn_Calculation;
+        private System.Windows.Forms.TextBox tb_Result;
     }
 }

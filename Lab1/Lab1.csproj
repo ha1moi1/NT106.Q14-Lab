@@ -76,11 +76,41 @@
     <Compile Include="Forms\0. Dashboard\Dashboard.Designer.cs">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\4. TicketManagement\Rooms\Room1\Room1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\4. TicketManagement\Rooms\Room1\Room1.Designer.cs">
+      <DependentUpon>Room1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\4. TicketManagement\Rooms\Room3\Room3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\4. TicketManagement\Rooms\Room3\Room3.Designer.cs">
+      <DependentUpon>Room3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\4. TicketManagement\Rooms\Room2\Room2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\4. TicketManagement\Rooms\Room2\Room2.Designer.cs">
+      <DependentUpon>Room2.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\5. CalculationOnDemand\CalculationOnDemand.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\5. CalculationOnDemand\CalculationOnDemand.Designer.cs">
       <DependentUpon>CalculationOnDemand.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\6. Zodiac\Zodiac.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\6. Zodiac\Zodiac.Designer.cs">
+      <DependentUpon>Zodiac.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\8. Eating\Eating.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\8. Eating\Eating.Designer.cs">
+      <DependentUpon>Eating.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -110,6 +140,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\5. CalculationOnDemand\CalculationOnDemand.resx">
       <DependentUpon>CalculationOnDemand.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\6. Zodiac\Zodiac.resx">
+      <DependentUpon>Zodiac.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\8. Eating\Eating.resx">
+      <DependentUpon>Eating.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

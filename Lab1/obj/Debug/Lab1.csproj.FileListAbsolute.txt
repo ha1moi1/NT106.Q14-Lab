@@ -15,3 +15,5 @@ D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1
 D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._3._1_ReadNum_version_Pro.ReadNumPro.resources
 D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._6._CalculationOnDemand.CalculationOnDemand.resources
 D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.TicketManagement.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._6._Zodiac.Zodiac.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms.Eating.resources

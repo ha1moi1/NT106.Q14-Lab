@@ -1,4 +1,7 @@
-﻿using Lab1.Forms._3._1_ReadNum_version_Pro;
+﻿using Lab1.Forms;
+using Lab1.Forms._3._1_ReadNum_version_Pro;
+using Lab1.Forms._6._CalculationOnDemand;
+using Lab1.Forms._6._Zodiac;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -80,6 +83,48 @@ namespace Lab1
             {
                 TicketManagement bt4 = new TicketManagement();
                 bt4.Show();
+            }
+            else
+            {
+                existingForm.Focus();
+            }
+        }
+
+        private void btnBT5_Click(object sender, EventArgs e)
+        {
+            Form existingForm = Application.OpenForms["CalculationOnDemand"];
+            if (existingForm == null)
+            {
+                CalculationOnDemand bt5 = new CalculationOnDemand();
+                bt5.Show();
+            }
+            else
+            {
+                existingForm.Focus();
+            }
+        }
+
+        private void btnBT6_Click(object sender, EventArgs e)
+        {
+            Form existingForm = Application.OpenForms["Zodiac"];
+            if (existingForm == null)
+            {
+                Zodiac bt6 = new Zodiac();
+                bt6.Show();
+            }
+            else
+            {
+                existingForm.Focus();
+            }
+        }
+
+        private void btnBT8_Click(object sender, EventArgs e)
+        {
+            Form existingForm = Application.OpenForms["Eating"];
+            if (existingForm == null)
+            {
+                Eating bt8 = new Eating();
+                bt8.Show();
             }
             else
             {

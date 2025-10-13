@@ -33,6 +33,9 @@
             this.btnBT3 = new System.Windows.Forms.Button();
             this.btnBT3_1 = new System.Windows.Forms.Button();
             this.btnBT4 = new System.Windows.Forms.Button();
+            this.btnBT5 = new System.Windows.Forms.Button();
+            this.btnBT6 = new System.Windows.Forms.Button();
+            this.btnBT8 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnBT1
@@ -90,11 +93,47 @@
             this.btnBT4.UseVisualStyleBackColor = true;
             this.btnBT4.Click += new System.EventHandler(this.btnBT4_Click);
             // 
+            // btnBT5
+            // 
+            this.btnBT5.Font = new System.Drawing.Font("Calibri", 11.78182F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBT5.Location = new System.Drawing.Point(543, 172);
+            this.btnBT5.Name = "btnBT5";
+            this.btnBT5.Size = new System.Drawing.Size(141, 49);
+            this.btnBT5.TabIndex = 8;
+            this.btnBT5.Text = "Bài Tập 5";
+            this.btnBT5.UseVisualStyleBackColor = true;
+            this.btnBT5.Click += new System.EventHandler(this.btnBT5_Click);
+            // 
+            // btnBT6
+            // 
+            this.btnBT6.Font = new System.Drawing.Font("Calibri", 11.78182F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBT6.Location = new System.Drawing.Point(105, 277);
+            this.btnBT6.Name = "btnBT6";
+            this.btnBT6.Size = new System.Drawing.Size(141, 49);
+            this.btnBT6.TabIndex = 9;
+            this.btnBT6.Text = "Bài Tập 6";
+            this.btnBT6.UseVisualStyleBackColor = true;
+            this.btnBT6.Click += new System.EventHandler(this.btnBT6_Click);
+            // 
+            // btnBT8
+            // 
+            this.btnBT8.Font = new System.Drawing.Font("Calibri", 11.78182F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBT8.Location = new System.Drawing.Point(543, 277);
+            this.btnBT8.Name = "btnBT8";
+            this.btnBT8.Size = new System.Drawing.Size(141, 49);
+            this.btnBT8.TabIndex = 10;
+            this.btnBT8.Text = "Bài Tập 8";
+            this.btnBT8.UseVisualStyleBackColor = true;
+            this.btnBT8.Click += new System.EventHandler(this.btnBT8_Click);
+            // 
             // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnBT8);
+            this.Controls.Add(this.btnBT6);
+            this.Controls.Add(this.btnBT5);
             this.Controls.Add(this.btnBT4);
             this.Controls.Add(this.btnBT3_1);
             this.Controls.Add(this.btnBT3);
@@ -112,6 +151,9 @@
         private System.Windows.Forms.Button btnBT3;
         private System.Windows.Forms.Button btnBT3_1;
         private System.Windows.Forms.Button btnBT4;
+        private System.Windows.Forms.Button btnBT5;
+        private System.Windows.Forms.Button btnBT6;
+        private System.Windows.Forms.Button btnBT8;
     }
 }
 

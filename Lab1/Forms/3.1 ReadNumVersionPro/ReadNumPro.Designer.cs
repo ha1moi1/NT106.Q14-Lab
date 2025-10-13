@@ -77,7 +77,7 @@
             this.tbResult.Location = new System.Drawing.Point(22, 254);
             this.tbResult.Name = "tbResult";
             this.tbResult.ReadOnly = true;
-            this.tbResult.Size = new System.Drawing.Size(321, 33);
+            this.tbResult.Size = new System.Drawing.Size(481, 33);
             this.tbResult.TabIndex = 12;
             this.tbResult.TextChanged += new System.EventHandler(this.tbResult_TextChanged);
             // 
@@ -95,9 +95,9 @@
             // tbReadNum
             // 
             this.tbReadNum.Font = new System.Drawing.Font("Calibri", 13.74545F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbReadNum.Location = new System.Drawing.Point(349, 127);
+            this.tbReadNum.Location = new System.Drawing.Point(254, 127);
             this.tbReadNum.Name = "tbReadNum";
-            this.tbReadNum.Size = new System.Drawing.Size(165, 33);
+            this.tbReadNum.Size = new System.Drawing.Size(249, 33);
             this.tbReadNum.TabIndex = 10;
             this.tbReadNum.TextChanged += new System.EventHandler(this.tbReadNum_TextChanged);
             // 
@@ -107,9 +107,9 @@
             this.lbNum.Font = new System.Drawing.Font("Calibri", 13.74545F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbNum.Location = new System.Drawing.Point(17, 130);
             this.lbNum.Name = "lbNum";
-            this.lbNum.Size = new System.Drawing.Size(326, 26);
+            this.lbNum.Size = new System.Drawing.Size(231, 26);
             this.lbNum.TabIndex = 9;
-            this.lbNum.Text = "Nhập vào một số nguyên từ 0 đến 9:";
+            this.lbNum.Text = "Nhập vào một số nguyên:";
             this.lbNum.Click += new System.EventHandler(this.lbNum_Click);
             // 
             // label1
