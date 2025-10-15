@@ -36,6 +36,7 @@
             this.btnBT5 = new System.Windows.Forms.Button();
             this.btnBT6 = new System.Windows.Forms.Button();
             this.btnBT8 = new System.Windows.Forms.Button();
+            this.btnBT7 = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnBT1
@@ -126,11 +127,23 @@
             this.btnBT8.UseVisualStyleBackColor = true;
             this.btnBT8.Click += new System.EventHandler(this.btnBT8_Click);
             // 
+            // btnBT7
+            // 
+            this.btnBT7.Font = new System.Drawing.Font("Calibri", 11.78182F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnBT7.Location = new System.Drawing.Point(327, 277);
+            this.btnBT7.Name = "btnBT7";
+            this.btnBT7.Size = new System.Drawing.Size(141, 49);
+            this.btnBT7.TabIndex = 11;
+            this.btnBT7.Text = "Bài Tập 7";
+            this.btnBT7.UseVisualStyleBackColor = true;
+            this.btnBT7.Click += new System.EventHandler(this.btnBT7_Click);
+            // 
             // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnBT7);
             this.Controls.Add(this.btnBT8);
             this.Controls.Add(this.btnBT6);
             this.Controls.Add(this.btnBT5);
@@ -154,6 +167,7 @@
         private System.Windows.Forms.Button btnBT5;
         private System.Windows.Forms.Button btnBT6;
         private System.Windows.Forms.Button btnBT8;
+        private System.Windows.Forms.Button btnBT7;
     }
 }
 

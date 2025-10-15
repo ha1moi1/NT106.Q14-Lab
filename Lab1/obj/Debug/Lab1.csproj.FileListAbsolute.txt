@@ -17,3 +17,7 @@ D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1
 D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.TicketManagement.resources
 D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._6._Zodiac.Zodiac.resources
 D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms.Eating.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._7._ArrayProcessing.ArrayProcessing.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._4._TicketManagement.Room1.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._4._TicketManagement.Room2.resources
+D:\Studying\Hoc Ky 3\NT106 - Network Programing\Lab\Projects\Lab1\obj\Debug\Lab1.Forms._4._TicketManagement.Room3.resources

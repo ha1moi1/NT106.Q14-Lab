@@ -144,15 +144,16 @@ namespace Lab1
             switch (selectedRoom)
             {
                 case 1:
-                    roomForm = new Room1();
+                    roomForm = new Room1(ticketPrice);
                     break;
                 case 2:
-                    roomForm = new Room2();
+                    roomForm = new Room2(ticketPrice);
                     break;
                 case 3:
-                    roomForm = new Room3();
+                    roomForm = new Room3(ticketPrice);
                     break;
             }
+
 
             if (roomForm != null)
             {

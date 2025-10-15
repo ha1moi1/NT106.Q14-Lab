@@ -2,6 +2,7 @@
 using Lab1.Forms._3._1_ReadNum_version_Pro;
 using Lab1.Forms._6._CalculationOnDemand;
 using Lab1.Forms._6._Zodiac;
+using Lab1.Forms._7._ArrayProcessing;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -125,6 +126,20 @@ namespace Lab1
             {
                 Eating bt8 = new Eating();
                 bt8.Show();
+            }
+            else
+            {
+                existingForm.Focus();
+            }
+        }
+
+        private void btnBT7_Click(object sender, EventArgs e)
+        {
+            Form existingForm = Application.OpenForms["ArrayProcessing"];
+            if (existingForm == null)
+            {
+                ArrayProcessing bt7 = new ArrayProcessing();
+                bt7.Show();
             }
             else
             {

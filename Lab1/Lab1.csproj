@@ -106,6 +106,12 @@
     <Compile Include="Forms\6. Zodiac\Zodiac.Designer.cs">
       <DependentUpon>Zodiac.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\7. ArrayProcessing\ArrayProcessing.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\7. ArrayProcessing\ArrayProcessing.Designer.cs">
+      <DependentUpon>ArrayProcessing.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\8. Eating\Eating.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -135,6 +141,15 @@
     <EmbeddedResource Include="Forms\3.1 ReadNumVersionPro\ReadNumPro.resx">
       <DependentUpon>ReadNumPro.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\4. TicketManagement\Rooms\Room1\Room1.resx">
+      <DependentUpon>Room1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\4. TicketManagement\Rooms\Room2\Room2.resx">
+      <DependentUpon>Room2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\4. TicketManagement\Rooms\Room3\Room3.resx">
+      <DependentUpon>Room3.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\4. TicketManagement\TicketManagement.resx">
       <DependentUpon>TicketManagement.cs</DependentUpon>
     </EmbeddedResource>
@@ -143,6 +158,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\6. Zodiac\Zodiac.resx">
       <DependentUpon>Zodiac.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\7. ArrayProcessing\ArrayProcessing.resx">
+      <DependentUpon>ArrayProcessing.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\8. Eating\Eating.resx">
       <DependentUpon>Eating.cs</DependentUpon>

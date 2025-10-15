@@ -35,6 +35,7 @@ namespace Lab1.Forms._6._CalculationOnDemand
                         }
                         result += "\r\n";
                     }
+                    tb_Result.Text = result;
                 }
                 else if (choice == "Tính toán giá trị")
                 {

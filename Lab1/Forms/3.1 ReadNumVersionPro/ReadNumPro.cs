@@ -29,7 +29,8 @@ namespace Lab1.Forms._3._1_ReadNum_version_Pro
 
         private void btnClear_Click(object sender, EventArgs e)
         {
-
+            tbReadNum.Clear();
+            tbResult.Clear();
         }
 
         private void btnReadNum_Click(object sender, EventArgs e)
@@ -39,7 +40,7 @@ namespace Lab1.Forms._3._1_ReadNum_version_Pro
             // Kiểm tra xem có phải là số hợp lệ không
             if (!ulong.TryParse(input, out ulong number))
             {
-                MessageBox.Show("Vui lòng nhập một số hợp lệ!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Số vừa nhập không hợp lệ, vui lòng kiểm tra lại!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -76,7 +77,7 @@ namespace Lab1.Forms._3._1_ReadNum_version_Pro
 
         private void btnClose_Click(object sender, EventArgs e)
         {
-
+            Close();
         }
 
         private string ReadNumber(ulong number)

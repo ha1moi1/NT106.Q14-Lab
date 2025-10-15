@@ -19,9 +19,17 @@ namespace Lab1
 
         private void btnReadNum_Click(object sender, EventArgs e)
         {
-            int number = int.Parse(tbReadNum.Text);
-            
-            switch(number)
+            int number;
+            if (!int.TryParse(tbReadNum.Text, out number))
+            {
+                MessageBox.Show("Số vừa nhập không hợp lệ, vui lòng kiểm tra lại!");
+                tbReadNum.Clear();
+                tbReadNum.Focus();
+                return;
+            }
+
+
+            switch (number)
             {
                 case 0:
                     {
